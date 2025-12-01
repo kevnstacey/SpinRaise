@@ -1,0 +1,7 @@
+{
+  "name": "SpinRaise MVP",
+  "description": "A vertical 'Price-is-Right' style spin-to-win fundraising application for nonprofits.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
